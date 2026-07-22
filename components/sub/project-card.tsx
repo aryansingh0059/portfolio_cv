@@ -42,7 +42,6 @@ export const ProjectCard = ({
     "REST APIs",
     "JWT Authentication",
     "Socket.io",
-    "Razorpay API",
     "AWS / Vercel",
   ],
   status = "live",
@@ -87,8 +86,6 @@ export const ProjectCard = ({
       "text-rose-300 border-rose-400/50 bg-rose-400/10 shadow-[0_0_10px_rgba(244,63,94,0.3)] hover:shadow-[0_0_20px_rgba(244,63,94,0.5)]",
     "Socket.io":
       "text-fuchsia-300 border-fuchsia-400/50 bg-fuchsia-400/10 shadow-[0_0_10px_rgba(217,70,239,0.3)] hover:shadow-[0_0_20px_rgba(217,70,239,0.5)]",
-    "Razorpay API":
-      "text-blue-300 border-blue-400/50 bg-blue-400/10 shadow-[0_0_10px_rgba(96,165,250,0.3)] hover:shadow-[0_0_20px_rgba(96,165,250,0.5)]",
     "AWS / Vercel":
       "text-orange-300 border-orange-400/50 bg-orange-400/10 shadow-[0_0_10px_rgba(251,146,60,0.3)] hover:shadow-[0_0_20px_rgba(251,146,60,0.5)]",
   };

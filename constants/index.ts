@@ -184,18 +184,7 @@ export const BACKEND_SKILL = [
     width: 70,
     height: 70,
   },
-  {
-    skill_name: "Prisma",
-    image: "prisma.png",
-    width: 70,
-    height: 70,
-  },
-  {
-    skill_name: "Graphql",
-    image: "graphql.png",
-    width: 80,
-    height: 80,
-  },
+
 ] as const;
 
 export const FULLSTACK_SKILL = [
@@ -227,12 +216,6 @@ export const FULLSTACK_SKILL = [
 ] as const;
 
 export const OTHER_SKILL = [
-  {
-    skill_name: "Go",
-    image: "go.png",
-    width: 60,
-    height: 60,
-  },
   {
     skill_name: "Docker",
     image: "docker.png", // Change from URL to local file
@@ -365,17 +348,17 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
-    title: "DocMatcher – Similar Document Matcher",
+    title: "Debugify – AI-Powered Code Reviewer",
     description:
-      "A MERN-based semantic document template matching system that identifies and ranks similar documents using meaning-based similarity instead of keyword matching. Leverages NLP embeddings to understand document context and deliver accurate similarity scores.",
-    image: "/projects/DocMatcher.png",
-    link: "https://github.com/aryansingh0059/Similar-Doc-matcher",
-    github: "https://github.com/aryansingh0059/Similar-Doc-matcher",
+      "A full-stack AI code review platform that helps developers ship 10x faster by catching bugs, security flaws, and performance bottlenecks in real-time. Powered by Llama-3.3-70b via Groq API with support for 16+ languages, one-click auto-fix suggestions, and a premium glassmorphic Monaco editor UI.",
+    image: "/projects/Debugify.png",
+    link: "https://debugify-six.vercel.app/",
+    github: "https://github.com/aryansingh0059/Debugify",
     status: "delivered",
-    technologies: ["MongoDB", "Express.js", "React", "Node.js", "NLP", "Python"],
+    technologies: ["React", "Vite", "Node.js", "Express.js", "MongoDB", "Groq API", "Framer Motion"],
     categories: ["fullstack", "ai-ml"],
     featured: true,
-    date: "2024-03-01"
+    date: "2025-01-01"
   },
   {
     title: "QuickCure – Premium Healthcare Dashboard",
