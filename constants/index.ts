@@ -348,6 +348,30 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+  title: "Edvora – AI-Powered E-Learning Platform",
+  description:
+    "A full-stack EdTech platform that enables instructors to create and manage courses while providing students with video-based learning and real-time progress tracking. Features secure role-based authentication, course payments via Razorpay, cloud-based media management, and an AI-powered virtual teacher that generates topic-based instructional videos and transcripts.",
+  image: "/projects/Edvora.png",
+  link: "https://edvora-beryl.vercel.app/",
+  github: "https://github.com/aryansingh0059/Edvora-E-learning1",
+  status: "delivered",
+  technologies: [
+    "React",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+    "Tailwind CSS",
+    "Redux",
+    "JWT",
+    "Cloudinary",
+    "Razorpay",
+    "Nodemailer"
+  ],
+  categories: ["fullstack", "ai-ml"],
+  featured: true,
+  date: "2026-05-01"
+},
+  {
     title: "Debugify – AI-Powered Code Reviewer",
     description:
       "A full-stack AI code review platform that helps developers ship 10x faster by catching bugs, security flaws, and performance bottlenecks in real-time. Powered by Llama-3.3-70b via Groq API with support for 16+ languages, one-click auto-fix suggestions, and a premium glassmorphic Monaco editor UI.",

@@ -289,7 +289,8 @@ export const Projects = () => {
                     title={project.title}
                     description={project.description}
                     link={project.link}
-                    // technologies={project.technologies}
+                    github={project.github}
+                    technologies={project.technologies as string[]}
                     // status={activeStatus}
                   />
                 </motion.div>

@@ -52,7 +52,16 @@ function Preloader({
   useEffect(() => {
     // Set mounted to true on client side only
     setMounted(true);
+    // Ensure the page always starts at the top
+    window.scrollTo({ top: 0, behavior: "instant" });
   }, []);
+
+  // Scroll to top once loading completes
+  useEffect(() => {
+    if (mounted && !isLoading) {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [isLoading, mounted]);
 
   useEffect(() => {
     // Only run on client side after mount
