@@ -77,7 +77,7 @@ export const Resume = () => {
               </a>
               <a
                 href="/resume.pdf"
-                download
+                download="Aryan_Kumar_Resume.pdf"
                 className="inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-cyan-600 to-blue-600 px-6 py-3 text-white font-semibold shadow-lg hover:shadow-cyan-500/30 transition-all"
               >
                 <ArrowDownTrayIcon className="h-5 w-5" />
