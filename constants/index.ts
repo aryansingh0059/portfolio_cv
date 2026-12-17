@@ -348,6 +348,34 @@ export interface Project {
 
 export const PROJECTS: Project[] = [
   {
+    title: "ASAP AI Interviewer – Adaptive Mock Interview Platform",
+    description:
+      "An adaptive AI mock interview platform built on MERN with LangChain and LangGraph. Features resume-based question generation, adaptive voice and text interviews, rubric-based scoring, Gemini and Groq model fallback, distributed rate limiting, Redis caching, BullMQ async workers, and a 10-stage Jenkins CI/CD pipeline with Playwright E2E tests and Trivy scans.",
+    image: "/projects/AsapAIInterviewer.jpg",
+    link: "https://asap-ai-interviewer.vercel.app/",
+    github: "https://github.com/aryansingh0059/ASAP-AI-INTERVIEWER",
+    status: "delivered",
+    technologies: [
+      "React",
+      "Node.js",
+      "Express.js",
+      "MongoDB",
+      "LangChain.js",
+      "LangGraph.js",
+      "Gemini",
+      "Groq",
+      "Redis",
+      "BullMQ",
+      "Docker",
+      "Jenkins",
+      "Playwright",
+      "Trivy",
+    ],
+    categories: ["fullstack", "ai-ml"],
+    featured: true,
+    date: "2026-12-01",
+  },
+  {
   title: "Edvora – AI-Powered E-Learning Platform",
   description:
     "A full-stack EdTech platform that enables instructors to create and manage courses while providing students with video-based learning and real-time progress tracking. Features secure role-based authentication, course payments via Razorpay, cloud-based media management, and an AI-powered virtual teacher that generates topic-based instructional videos and transcripts.",

@@ -205,11 +205,10 @@ export const Projects = () => {
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
                 onClick={() => setActiveStatus(statusKey)}
-                className={`flex items-center gap-3 px-6 py-4 rounded-xl font-semibold transition-all duration-300 ${
-                  activeStatus === statusKey
-                    ? `bg-gradient-to-r ${status.color} text-white shadow-lg scale-105`
-                    : "bg-white/5 text-gray-300 hover:bg-white/10 hover:text-white border border-white/10"
-                }`}
+                className={`flex items-center gap-3 px-6 py-4 rounded-xl font-semibold transition-all duration-300 ${activeStatus === statusKey
+                  ? `bg-gradient-to-r ${status.color} text-white shadow-lg scale-105`
+                  : "bg-white/5 text-gray-300 hover:bg-white/10 hover:text-white border border-white/10"
+                  }`}
               >
                 <span className="text-xl">{status.icon}</span>
                 <div className="text-left">
@@ -223,7 +222,7 @@ export const Projects = () => {
       </motion.div>
 
       {/* MAIN CONTENT – ONLY ACTIVE STATUS SHOWN */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto">
+      <div className="relative z-10 w-full max-w-6xl mx-auto">
         {/* Active status title + description */}
         <motion.div
           key={`${activeStatus}-header`}
@@ -259,7 +258,7 @@ export const Projects = () => {
               variants={containerVariants}
               initial="hidden"
               animate="visible"
-              className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8"
+              className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 auto-rows-fr"
             >
               {currentProjects.map((project) => (
                 <motion.div
@@ -270,7 +269,7 @@ export const Projects = () => {
                     scale: 1.02,
                     transition: { duration: 0.3 },
                   }}
-                  className="group relative"
+                  className="group relative h-full"
                 >
                   {project.featured && (
                     <div className="absolute -top-2 -left-2 z-20 bg-gradient-to-r from-yellow-500 to-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full shadow-lg">
@@ -291,7 +290,7 @@ export const Projects = () => {
                     link={project.link}
                     github={project.github}
                     technologies={project.technologies as string[]}
-                    // status={activeStatus}
+                  // status={activeStatus}
                   />
                 </motion.div>
               ))}
@@ -332,11 +331,10 @@ export const Projects = () => {
               return (
                 <div
                   key={statusKey}
-                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm ${
-                    activeStatus === statusKey
-                      ? `bg-gradient-to-r ${status.color} text-white`
-                      : "bg-white/5 text-gray-400"
-                  }`}
+                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm ${activeStatus === statusKey
+                    ? `bg-gradient-to-r ${status.color} text-white`
+                    : "bg-white/5 text-gray-400"
+                    }`}
                 >
                   <span>{status.icon}</span>
                   <span>{count}</span>
